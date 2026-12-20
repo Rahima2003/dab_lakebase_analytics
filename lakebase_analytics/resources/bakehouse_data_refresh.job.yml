@@ -22,6 +22,7 @@ resources:
           default: ${var.catalog}
         - name: schema
           default: ${var.schema}
+          
 
       tasks:
         - task_key: customer_360

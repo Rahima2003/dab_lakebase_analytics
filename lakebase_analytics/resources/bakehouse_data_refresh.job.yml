@@ -1,6 +1,7 @@
 # A sample job for lakebase_analytics.
 
 resources:
+  
   jobs:
     bakehouse_data_refresh:
       name: bakehouse_data_refresh

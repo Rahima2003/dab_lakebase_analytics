@@ -3,7 +3,7 @@
 resources:
   
   jobs:
-    
+
     bakehouse_data_refresh:
       name: bakehouse_data_refresh
 
@@ -38,3 +38,4 @@ resources:
         - environment_key: default
           spec:
             environment_version: "5"
+            
